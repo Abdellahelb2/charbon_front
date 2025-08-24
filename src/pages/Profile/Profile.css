@@ -1,0 +1,246 @@
+.client-profile {
+    min-height: 100vh;
+    background-color: #f9fafb;
+    font-family: sans-serif;
+}
+
+.header {
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.profile-card button {
+    background-color: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+    /* Responsive width */
+    max-width: 300px;
+    width: 100%;
+
+    /* Centering */
+    display: block;
+    margin: 20px auto 0 auto;
+    text-align: center;
+}
+
+.profile-card button:hover {
+    background-color: #4f46e5;
+    transform: translateY(-2px);
+}
+
+/* Keep margin-top:40% only on large screens */
+.profile-card__header {
+    margin-top: 40%;
+    text-align: center;
+}
+
+/* Override margin-top on smaller screens */
+@media (max-width: 1023px) {
+    .profile-card__header {
+        margin-top: 2rem;
+    }
+}
+
+.profile-card button:active {
+    transform: translateY(0);
+    background-color: #4338ca;
+}
+
+.header-content {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-weight: 500;
+    color: white;
+    transition: background 0.2s;
+}
+
+.edit-btn { background-color: #2563eb; }
+.edit-btn:hover { background-color: #1d4ed8; }
+
+.save-btn { background-color: #16a34a; }
+.save-btn:hover { background-color: #15803d; }
+
+.cancel-btn { background-color: #4b5563; }
+.cancel-btn:hover { background-color: #374151; }
+
+.main-content {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media(min-width: 768px) {
+    .profile-grid {
+        grid-template-columns: 1fr 1.5fr;
+    }
+}
+
+@media(min-width: 1024px) {
+    .profile-grid {
+        grid-template-columns: 1fr 2fr;
+    }
+}
+
+.profile-card, .details-card {
+    background: white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.avatar-section {
+    width: 6.7rem;
+    height: 6.7rem;
+    background-color: #dbeafe;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem auto;
+    flex-shrink: 0;
+}
+
+.avatar-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    color: #2563eb;
+}
+
+.job-title {
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.company {
+    font-size: 0.875rem;
+    color: #9ca3af;
+}
+
+.quick-stats {
+    margin-top: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.stat-box {
+    text-align: center;
+    padding: 1rem;
+    background-color: #f9fafb;
+    border-radius: 0.5rem;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+.stat-label {
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.details-card h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #111827;
+}
+
+.info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.info-field {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    border-bottom: 1px solid #f3f4f6;
+    padding-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: #2563eb;
+    margin-top: 0.25rem;
+}
+
+.info-content {
+    flex: 1;
+}
+
+.info-label {
+    display: block;
+    font-size: 0.875rem;
+    color: #374151;
+    margin-bottom: 0.25rem;
+}
+
+.info-text {
+    font-weight: 500;
+    color: #111827;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+.info-input {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    outline: none;
+}
+
+.info-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.5);
+}
+
+.textarea {
+    resize: none;
+}

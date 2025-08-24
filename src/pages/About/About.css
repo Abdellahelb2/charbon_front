@@ -1,0 +1,238 @@
+:root {
+    --primary: #2c3e50;
+    --secondary: #3498db;
+    --text-dark: #1a1a1a;
+    --text-light: #666;
+    --bg-light: #f8f9fa;
+    --bg-card: #fff;
+    --shadow: rgba(0, 0, 0, 0.1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 5rem 1rem;
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* HERO */
+.hero-section {
+    text-align: center;
+    margin-bottom: 5rem;
+    animation: fadeInUp 1s ease forwards;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--primary), #34495e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+/* CONTENT */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 3rem;
+    margin-bottom: 5rem;
+}
+
+.content-card {
+    background: var(--bg-card);
+    border-radius: 1rem;
+    padding: 2.5rem;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 10px 25px var(--shadow);
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+.content-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--secondary), #2980b9);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.4rem;
+    color: var(--primary);
+    margin-bottom: 0.75rem;
+}
+
+.card-description {
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+/* MISSION */
+.mission-section {
+    background: linear-gradient(135deg, var(--bg-light), #e9ecef);
+    border-radius: 1.5rem;
+    padding: 3rem 2rem;
+    text-align: center;
+    margin-bottom: 5rem;
+    animation: fadeIn 1.2s ease-in-out forwards;
+}
+
+.mission-title {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary);
+}
+
+.mission-text {
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* STATS */
+.stats-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+    margin-bottom: 5rem;
+}
+
+.stat-item {
+    background: white;
+    padding: 2rem 1rem;
+    text-align: center;
+    border-radius: 1rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: scale(1.05);
+}
+
+.stat-number {
+    font-size: 2rem;
+    color: var(--secondary);
+    font-weight: 700;
+}
+
+.stat-label {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+/* VALUES */
+.values-section {
+    background: var(--primary);
+    color: white;
+    padding: 4rem 2rem;
+    border-radius: 1.5rem;
+    text-align: center;
+}
+
+.values-title {
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+}
+
+.value-item {
+    text-align: center;
+}
+
+.value-icon {
+    width: 70px;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(6px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin: 0 auto 1rem;
+}
+
+.value-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.value-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .about-container {
+        padding: 2rem 1rem;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .content-card {
+        padding: 1.8rem;
+    }
+
+    .mission-section, .values-section {
+        padding: 2rem 1.5rem;
+    }
+
+    .values-grid {
+        gap: 1.5rem;
+    }
+}

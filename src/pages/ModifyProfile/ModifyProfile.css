@@ -1,0 +1,62 @@
+
+.modify-profile-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9fafb;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.modify-profile-form .form-label {
+    font-weight: 600;
+    color: #444;
+}
+
+.modify-profile-form .form-control {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ced4da;
+}
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.submit-btn {
+    padding: 10px 30px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.submit-btn {
+    width: 20%;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .modify-profile-container {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    .form-title {
+        font-size: 20px;
+    }
+
+    .submit-btn {
+        font-size: 16px;
+    }
+}
